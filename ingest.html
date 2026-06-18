@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Film Submission Portal</title>
+</head>
+<body>
+  <h2>Film Submission Portal</h2>
+  <form method="POST" action="/ingest">
+    <label>Title *</label>
+    <input type="text" name="title" required />
+
+    <label>Screener link *</label>
+    <input type="url" name="screener" required />
+
+    <label>Contact email *</label>
+    <input type="email" name="email" required />
+
+    <label>
+      <input type="checkbox" name="rights" />
+      I confirm I own the rights *
+    </label>
+
+    <button type="submit">Submit Film</button>
+  </form>
+</body>
+</html>
